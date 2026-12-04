@@ -51,6 +51,7 @@ Other lists.
 
 ## Other websites
 - [.NET Remotely](https://dotnetremotely.com) - Focus on .NET.
+- AI Jobs Expert - Remote expert AI-training jobs, pay shown up front.
 - [ArbeitNow](https://www.arbeitnow.com) - Focus on Germany.
 - [Career Vault](https://www.careervault.io) - Companies that prioritize employee well-being.
 - [Crossover](https://www.crossover.com/)
